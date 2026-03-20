@@ -1,20 +1,56 @@
 {
 	"enterprise-zone": {
 		"aliases": [
-		
+			"企业专区"
 		],
 		"codePaths": [
-		
 		],
-		"notes": ""
+		"notes": "企业专区主业务目录。"
 	},
 	"home": {
 		"aliases": [
-		
+			"home",
+			"首页",
+			"启动"
 		],
 		"codePaths": [
-		
 		],
-		"notes": ""
+		"notes": "包含应用启动、首页容器和首页业务楼层。"
+	},
+	"hybrid": {
+		"aliases": [
+			"hybrid",
+			"H5",
+			"容器",
+			"混合容器"
+		],
+		"codePaths": [
+		],
+		"notes": "Hybrid 基座能力在。"
+	},
+	"im": {
+		"aliases": [
+			"im"
+		],
+		"codePaths": [
+		],
+		"notes": "包含 IM 基座。"
+	},
+	"job-detail": {
+		"aliases": [
+			"职位详情",
+			"岗位详情"
+		],
+		"codePaths": [
+		],
+		"notes": "职位详情主逻辑。"
+	},
+	"message": {
+		"aliases": [
+			"消息中心"
+		],
+		"codePaths": [
+		],
+		"notes": "消息中心。"
 	}
 }
